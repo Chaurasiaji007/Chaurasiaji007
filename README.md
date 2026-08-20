@@ -6,7 +6,7 @@
 <!-- Animated Typing Text -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&width=435&lines=B.Tech+CSE+(AI%2FML)+Student;Exploring+Computer+Vision+%26+NLP;Building+Real-World+AI+Projects" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&width=435&lines=B.Tech+CSE+(AI%2FML)+Student;Exploring+Computer+Vision+%26+NLP;Building+Real-World+(AI%2FML)+Projects" alt="Typing SVG" />
   </a>
 </div>
 
